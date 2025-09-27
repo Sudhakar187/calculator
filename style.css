@@ -1,0 +1,98 @@
+/* Body Styling */
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: linear-gradient(135deg, #89f7fe, #66a6ff);
+  font-family: 'Roboto', sans-serif;
+}
+
+/* Calculator Container */
+.calculator {
+  background: #1e1e1e;
+  padding: 25px;
+  border-radius: 25px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+  width: 280px;
+}
+
+/* Display */
+#display {
+  width: 100%;          /* Take full width of calculator */
+  box-sizing: border-box; /* Include padding in width calculation */
+  height: 60px;
+  margin-bottom: 20px;
+  font-size: 28px;
+  text-align: right;
+  padding: 0 15px;       /* Horizontal padding */
+  border: none;
+  border-radius: 12px;
+  background: #2a2a2a;
+  color: #fff;
+  box-shadow: inset 0 4px 6px rgba(0,0,0,0.5);
+  display: block;        /* Ensures it fills container properly */
+}
+
+
+/* Buttons Grid */
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  grid-gap: 12px;
+}
+
+/* Button Base Styling */
+button {
+  height: 60px;
+  font-size: 22px;
+  font-weight: bold;
+  border: none;
+  border-radius: 15px;
+  background: #333;
+  color: #fff;
+  cursor: pointer;
+  box-shadow: 0 5px #1c1c1c;
+  transition: all 0.2s ease;
+}
+
+/* Hover and Active Effects */
+button:hover {
+  background: #555;
+  transform: translateY(-2px);
+  box-shadow: 0 7px #1c1c1c;
+}
+
+button:active {
+  transform: translateY(2px);
+  box-shadow: 0 3px #1c1c1c;
+}
+
+/* Operator Buttons */
+.operator {
+  background: #ff9500;
+  color: #fff;
+}
+
+.operator:hover {
+  background: #ffb347;
+}
+
+.operator:active {
+  background: #e08900;
+}
+
+/* Equals Button */
+#equals {
+  background: #34c759;
+  color: #fff;
+  grid-column: span 4;
+}
+
+#equals:hover {
+  background: #6ee99f;
+}
+
+#equals:active {
+  background: #28a745;
+}
